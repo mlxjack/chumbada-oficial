@@ -140,7 +140,7 @@ body {
   box-shadow: 0 10px 40px rgba(0, 0, 0, .35);
   animation: surgir 1s ease 2.6s both;
 }
-.fita-trilho { display: flex; width: max-content; gap: 1.4rem; padding: .7rem 0; animation: correr 28s linear infinite; }
+.fita-trilho { display: flex; width: max-content; gap: 1.4rem; padding: .7rem 0; animation: correr 165s linear infinite; padding-right: 1.4rem; }
 .fita span { font-family: 'Big Shoulders Display', sans-serif; font-weight: 900; font-size: clamp(1.1rem, 2.6vw, 1.6rem); letter-spacing: .08em; white-space: nowrap; }
 .fita i { font-style: normal; color: var(--azul); align-self: center; }
 @keyframes correr { to { transform: translateX(-50%); } }
